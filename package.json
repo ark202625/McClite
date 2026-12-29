@@ -1,0 +1,1 @@
+{"name":"mcclite","private":true,"scripts":{"start":"node server.js"},"dependencies":{"mineflayer":"^4"},"engines":{"node":">=22"}}
